@@ -1,6 +1,6 @@
 const gamma='https://gamma-api.polymarket.com'
 const clob='https://clob.polymarket.com'
-const us='https://gateway.polymarket.us/v1/markets?limit=5'
+const us='https://gateway.polymarket.us/v1/markets?limit=5&active=true&closed=false'
 export async function get(url){
   for(let attempt=0;attempt<3;attempt++){
     try{
@@ -30,12 +30,14 @@ export async function catalog(sample=false){
   do{
     const data=await get(gamma+'/markets/keyset?active=true&closed=false&limit=500&include_tag=true'+
       (cursor?'&after_cursor='+encodeURIComponent(cursor):''))
-    if(!Array.isArray(data.markets)||++pages>1000)throw Error('catalog pagination')
+    if(!Array.isArray(data.markets)||++pages>3000)throw Error('catalog pagination')
     for(const m of data.markets){
       if(!allowed(m)||!m.acceptingOrders||!m.enableOrderBook||
         !/^\d+$/.test(m.id)||!m.clobTokenIds||list(m.outcomes).join()!=='Yes,No')continue
       all.set(m.id,m)
     }
+    if(pages%100===0)console.log('Pages',pages,'eligible',all.size)
+    if(data.next_cursor && cursor===data.next_cursor)throw Error('repeated cursor')
     if(sample && all.size>=40)break
     cursor=data.next_cursor
   }while(cursor)
