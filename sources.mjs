@@ -24,7 +24,7 @@ export function allowed(m){
   return !/\b(crypto\w*|bitcoin|ethereum|btc|eth|xrp|solana|sol|doge\w*|stablecoins?|altcoins?|blockchain|defi|memecoins?|token price|fdv|bnb|litecoin|cardano|satoshi|usdt|usdc)\b/i.test(labels)
 }
 const list=x=>Array.isArray(x)?x:JSON.parse(x)
-export async function catalog(){
+export async function catalog(sample=false){
   let cursor='', pages=0
   const all=new Map()
   do{
@@ -36,6 +36,7 @@ export async function catalog(){
         !/^\d+$/.test(m.id)||!m.clobTokenIds||list(m.outcomes).join()!=='Yes,No')continue
       all.set(m.id,m)
     }
+    if(sample && all.size>=40)break
     cursor=data.next_cursor
   }while(cursor)
   if(!all.size)throw Error('empty eligible catalog')
