@@ -1,0 +1,48 @@
+name: PolyEngine
+on:
+  pull_request:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: paper-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  verify:
+    timeout-minutes: 13
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node test.mjs
+      - run: node scan.mjs probe
+        if: github.event_name == 'pull_request'
+      - name: Exercise full scan and historical replay without pushing
+        if: github.event_name == 'pull_request'
+        run: |
+          mkdir "$RUNNER_TEMP/simulation"
+          cp *.mjs "$RUNNER_TEMP/simulation/"
+          cd "$RUNNER_TEMP/simulation"
+          node scan.mjs
+          node scan.mjs backtest
+          cat data/README.md
+  paper:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.POLY_STOP != '1'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          if test -e STOP; then exit 0; fi
+          node scan.mjs
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          git commit -m "Record paper scan"
+          git push origin HEAD:main
