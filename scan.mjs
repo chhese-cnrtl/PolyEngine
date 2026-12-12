@@ -25,7 +25,7 @@ function report(e){
 }
 const us=await usa().catch(e=>{report(e);return []})
 console.log('US sample',us,errors)
-const all=await catalog()
+const all=await catalog(probe)
 console.log('International eligible',all.size)
 const held=new Set([s.live,...Object.values(s.trials)].flatMap(a=>Object.keys(a.positions)))
 function rotate(ids,key,n){
@@ -34,7 +34,7 @@ function rotate(ids,key,n){
   s[key]=(i+n)%ids.length
   return ids.slice(i).concat(ids.slice(0,i)).slice(0,n)
 }
-const active=[...all.keys()].sort((a,b)=>Number(b && all.get(b).volume24hr||0)-Number(all.get(a).volume24hr||0))
+const active=[...all.keys()].sort((a,b)=>Number(all.get(b).volume24hr||0)-Number(all.get(a).volume24hr||0))
 const missing=Object.keys(s.observations).filter(id=>!all.has(id))
 const ids=[...new Set([...held,...active.slice(0,40),
   ...rotate(active.slice(40),'cursor',120),...rotate(missing,'pending',60)])]
@@ -45,7 +45,7 @@ for(let i=0;i<ids.length;i+=8){
     catch(e){report(e)}
   }))
   rows.push(...batch.filter(Boolean))
-  if(probe&&rows.some(m=>m.books))break
+  if(probe && (rows.some(m=>m.books)||i>=32))break
 }
 console.log('Snapshots and resolutions',rows.length,errors)
 if(!rows.some(m=>m.books))throw Error('No verified books')
