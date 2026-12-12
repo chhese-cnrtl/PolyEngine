@@ -1,29 +1,31 @@
 # PolyEngine · Paper only
 
-2026-12-12T20:05:22.000Z
+2026-12-12T21:03:31.000Z
 
 **Simulation active**
 
-International · 63384 eligible · 134 quoted · 26 request or quote skips
+International · 62699 eligible · 96 quoted · 64 request or quote skips
 
 US · 5 catalog samples · observation only
 
 | Account | USD |
 |---|---:|
-| Cash | $100.00000 |
-| Equity | $100.00000 |
+| Cash | $96.54560 |
+| Equity | $99.84032 |
 | Realized | $0.00000 |
-| Unrealized | $0.00000 |
-| Net P&L | $0.00000 |
-| Fees | $0.00000 |
+| Unrealized | $-0.15968 |
+| Net P&L | $-0.15968 |
+| Fees | $0.05440 |
 
-ROI **0.0000%** · 0 fills
+ROI **-0.1597%** · 1 fills
 
 ## Open positions
 
+- Will Stade Brestois 29 win on 2026-12-12? · swing · 5 × NO · $-0.15968 · marked 2026-12-12T21:03:31.000Z
 
 ## Latest fills
 
+- BUY NO × 5 · Will Stade Brestois 29 win on 2026-12-12? · gross $3.40000 · fee $0.05440
 
 ## Strategy trials
 
@@ -31,7 +33,7 @@ ROI **0.0000%** · 0 fills
 - arb1000 · 0 fills · $0.00000
 - value50000 · 0 fills · $0.00000
 - value100000 · 0 fills · $0.00000
-- swing15000 · 0 fills · $0.00000
-- swing30000 · 0 fills · $0.00000
+- swing15000 · 1 fills · $-0.15968
+- swing30000 · 1 fills · $-0.15968
 
 Thresholds in millionths of USD per share: {"arb":1000,"value":100000,"swing":30000}
