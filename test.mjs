@@ -35,3 +35,30 @@ eq(Object.keys(z.live.positions).length,6)
 z.live.peak=130*unit
 step(z,[],2)
 eq(Boolean(z.live.halted),true)
+
+const history=[
+  [1,[market()]],
+  [902,[{id:'1',payout:[unit,0]}]],
+  [604801,[market('2')]]
+]
+const original=state(), replay=state()
+const archive=JSON.stringify(history)
+for(const [time,rows] of history)step(original,rows,time)
+for(const [time,rows] of JSON.parse(archive))step(replay,rows,time)
+eq(JSON.stringify(replay),JSON.stringify(original))
+eq(replay.models.test.total,1)
+eq(replay.live.cash,95200000)
+eq(replay.live.fees,0)
+
+const opt=state()
+step(opt,[],1)
+opt.trials.value50000.trades=20
+opt.trials.value50000.cash+=unit
+opt.trials.value50000.realized+=unit
+step(opt,[],902)
+eq(opt.choices.value,100000)
+step(opt,[],604801)
+eq(opt.choices.value,50000)
+eq(allowed({question:'Up?',tags:[{label:'Crypto'}]}),false)
+eq(book({asset_id:'1',timestamp:1000,bids:[{price:.3,size:5},{price:.4,size:6}],
+  asks:[{price:.6,size:5}]},'1',1).bid[0],400000)
