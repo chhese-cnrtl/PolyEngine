@@ -1,8 +1,5 @@
 name: PolyEngine
 on:
-  push:
-    branches: [polyengine-v1]
-    paths: [test.mjs, scan.mjs]
   pull_request:
   schedule:
     - cron: '7,22,37,52 * * * *'
@@ -11,9 +8,10 @@ permissions:
   contents: read
 concurrency:
   group: paper-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   verify:
+    timeout-minutes: 5
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +19,7 @@ jobs:
           persist-credentials: false
       - run: node test.mjs
       - run: node scan.mjs probe
-        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        if: github.event_name == 'pull_request'
   paper:
     needs: verify
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && vars.POLY_STOP != '1'
