@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-13T20:57:32.000Z
+2026-12-13T22:06:02.000Z
 
 **Simulation active**
 
-International · 55285 eligible · 123 quoted · 37 request or quote skips
+International · 54063 eligible · 125 quoted · 35 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -26,13 +26,11 @@ ROI **-1.0262%** · 7 fills
 - Will Parma Calcio 1913 win on 2026-12-13? · swing · 5 × YES · $-0.12218 · marked 2026-12-13T18:44:14.000Z **STALE**
 - Parma Calcio 1913 vs. ACF Fiorentina  Both Teams to Score · swing · 5 × NO · $-0.22838 · marked 2026-12-13T18:44:14.000Z **STALE**
 - Will Real Sociedad de Fútbol win on 2026-12-13? · swing · 5 × YES · $-0.12538 · marked 2026-12-13T18:44:14.000Z **STALE**
-- Will Real Madrid CF win on 2026-12-13? · swing · 5 × YES · $-0.07598 · marked 2026-12-13T20:57:32.000Z
-- Will SSC Napoli win on 2026-12-13? · swing · 5 × NO · $-0.16718 · marked 2026-12-13T20:57:32.000Z
+- Will Real Madrid CF win on 2026-12-13? · swing · 5 × YES · $-0.07598 · marked 2026-12-13T20:57:32.000Z **STALE**
+- Will SSC Napoli win on 2026-12-13? · swing · 5 × NO · $-0.16718 · marked 2026-12-13T20:57:32.000Z **STALE**
 
 ## Latest fills
 
-- BUY YES × 5 · Will Real Madrid CF win on 2026-12-13? · gross $4.75000 · fee $0.01188
-- BUY NO × 5 · Will SSC Napoli win on 2026-12-13? · gross $3.15000 · fee $0.05828
 
 ## Strategy trials
 
