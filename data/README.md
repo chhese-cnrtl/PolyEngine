@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-18T23:10:18.000Z
+2026-12-18T23:35:17.000Z
 
 **Simulation active**
 
-International · 57713 eligible · 37 quoted · 124 request or quote skips
+International · 57502 eligible · 72 quoted · 89 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -31,7 +31,6 @@ ROI **-1.2969%** · 9 fills
 
 ## Latest fills
 
-- SELL NO × 5 · Brie Larson as Captain Marvel? · gross $1.35000 · fee $0.00986
 
 ## Strategy trials
 
