@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-19T09:57:23.000Z
+2026-12-19T10:34:05.000Z
 
 **Simulation active**
 
-International · 54224 eligible · 39 quoted · 122 request or quote skips
+International · 54260 eligible · 41 quoted · 120 request or quote skips
 
 US · 5 catalog samples · observation only
 
