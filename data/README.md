@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-21T08:08:01.000Z
+2026-12-21T09:01:51.000Z
 
 **Simulation active**
 
-International · 45870 eligible · 109 quoted · 51 request or quote skips
+International · 45974 eligible · 96 quoted · 64 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -31,7 +31,6 @@ ROI **-1.8213%** · 11 fills
 
 ## Latest fills
 
-- SELL YES × 5 · Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026? · gross $0.63500 · fee $0.00554
 
 ## Strategy trials
 
