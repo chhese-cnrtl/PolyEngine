@@ -8,3 +8,4 @@
 {"now":1797633597,"action":"BUY","id":"1818699","title":"Brie Larson as Captain Marvel?","strategy":"swing","side":"NO","shares":5,"gross":1600000,"fees":10880,"profit":null,"cash":70757380}
 {"now":1797635418,"action":"SELL","id":"1818699","title":"Brie Larson as Captain Marvel?","strategy":"swing","side":"NO","shares":5,"gross":1350000,"fees":9860,"profit":-270740,"cash":72097520}
 {"now":1797835510,"action":"BUY","id":"7882334","title":"Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?","strategy":"swing","side":"YES","shares":5,"gross":1145000,"fees":8830,"profit":null,"cash":70943690}
+{"now":1797840481,"action":"SELL","id":"7882334","title":"Will Elon Musk post 40-64 tweets from December 19 to December 21, 2026?","strategy":"swing","side":"YES","shares":5,"gross":635000,"fees":5540,"profit":-524370,"cash":71573150}
