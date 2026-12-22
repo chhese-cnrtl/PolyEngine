@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-22T05:53:52.000Z
+2026-12-22T06:36:10.000Z
 
 **Simulation active**
 
-International · 44811 eligible · 108 quoted · 53 request or quote skips
+International · 44354 eligible · 58 quoted · 103 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -31,7 +31,6 @@ ROI **-1.3713%** · 13 fills
 
 ## Latest fills
 
-- SELL YES × 5 · Will the average Ornn B300 rental price in December 2026 be above  10.50? · gross $1.70000 · fee $0.00000
 
 ## Strategy trials
 
