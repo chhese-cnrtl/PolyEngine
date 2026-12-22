@@ -1,23 +1,23 @@
 # PolyEngine · Paper only
 
-2026-12-22T21:01:30.000Z
+2026-12-22T21:36:00.000Z
 
 **Simulation active**
 
-International · 45985 eligible · 123 quoted · 39 request or quote skips
+International · 45922 eligible · 113 quoted · 49 request or quote skips
 
 US · 5 catalog samples · observation only
 
 | Account | USD |
 |---|---:|
-| Cash | $72.02315 |
-| Equity | $98.62873 |
+| Cash | $70.80834 |
+| Equity | $98.53424 |
 | Realized | $-0.34511 |
-| Unrealized | $-1.02616 |
-| Net P&L | $-1.37127 |
-| Fees | $0.31685 |
+| Unrealized | $-1.12065 |
+| Net P&L | $-1.46576 |
+| Fees | $0.36166 |
 
-ROI **-1.3713%** · 13 fills
+ROI **-1.4658%** · 14 fills
 
 ## Open positions
 
@@ -28,17 +28,19 @@ ROI **-1.3713%** · 13 fills
 - Will Real Sociedad de Fútbol win on 2026-12-13? · swing · 5 × YES · $-0.12538 · marked 2026-12-13T18:44:14.000Z **STALE**
 - Will Real Madrid CF win on 2026-12-13? · swing · 5 × YES · $-0.07598 · marked 2026-12-13T20:57:32.000Z **STALE**
 - Will SSC Napoli win on 2026-12-13? · swing · 5 × NO · $-0.16718 · marked 2026-12-13T20:57:32.000Z **STALE**
+- Will Estoril Praia win on 2026-12-22? · swing · 5 × YES · $-0.09449 · marked 2026-12-22T21:36:00.000Z
 
 ## Latest fills
 
+- BUY YES × 5 · Will Estoril Praia win on 2026-12-22? · gross $1.17000 · fee $0.04481
 
 ## Strategy trials
 
 - arb100 · 0 fills · $0.00000
 - arb1000 · 0 fills · $0.00000
-- value50000 · 17 fills · $-1.69550
-- value100000 · 15 fills · $-0.92472
+- value50000 · 21 fills · $-4.42632
+- value100000 · 19 fills · $-3.65554
 - swing15000 · 7 fills · $-0.87210
-- swing30000 · 13 fills · $-1.37127
+- swing30000 · 14 fills · $-1.46576
 
 Thresholds in millionths of USD per share: {"arb":1000,"value":100000,"swing":30000}
