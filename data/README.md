@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-22T22:54:56.000Z
+2026-12-22T23:23:30.000Z
 
 **Simulation active**
 
-International · 46573 eligible · 60 quoted · 104 request or quote skips
+International · 46753 eligible · 83 quoted · 81 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -36,8 +36,8 @@ ROI **-2.4005%** · 15 fills
 
 - arb100 · 0 fills · $0.00000
 - arb1000 · 0 fills · $0.00000
-- value50000 · 22 fills · $-5.56424
-- value100000 · 20 fills · $-4.79346
+- value50000 · 22 fills · $-5.61412
+- value100000 · 20 fills · $-4.84334
 - swing15000 · 7 fills · $-0.87210
 - swing30000 · 15 fills · $-2.40045
 
