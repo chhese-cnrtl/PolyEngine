@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-22T22:14:40.000Z
+2026-12-22T22:54:56.000Z
 
 **Simulation active**
 
-International · 46460 eligible · 81 quoted · 83 request or quote skips
+International · 46573 eligible · 60 quoted · 104 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -31,7 +31,6 @@ ROI **-2.4005%** · 15 fills
 
 ## Latest fills
 
-- SELL YES × 5 · Will Estoril Praia win on 2026-12-22? · gross $0.19500 · fee $0.00937
 
 ## Strategy trials
 
