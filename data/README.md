@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-23T23:40:01.000Z
+2026-12-24T00:12:20.000Z
 
 **Simulation active**
 
-International · 50524 eligible · 106 quoted · 61 request or quote skips
+International · 50509 eligible · 75 quoted · 92 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -41,4 +41,4 @@ ROI **-2.4005%** · 15 fills
 - swing15000 · 7 fills · $-0.87210
 - swing30000 · 15 fills · $-2.40045
 
-Thresholds in millionths of USD per share: {"arb":1000,"value":100000,"swing":30000}
+Thresholds in millionths of USD per share: {"arb":1000,"value":null,"swing":30000}
