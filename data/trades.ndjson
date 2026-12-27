@@ -13,3 +13,4 @@
 {"now":1797918832,"action":"SELL","id":"7277467","title":"Will the average Ornn B300 rental price in December 2026 be above $10.50?","strategy":"swing","side":"YES","shares":5,"gross":1700000,"fees":0,"profit":450000,"cash":72023150}
 {"now":1797975360,"action":"BUY","id":"7824768","title":"Will Estoril Praia win on 2026-12-22?","strategy":"swing","side":"YES","shares":5,"gross":1170000,"fees":44810,"profit":null,"cash":70808340}
 {"now":1797977680,"action":"SELL","id":"7824768","title":"Will Estoril Praia win on 2026-12-22?","strategy":"swing","side":"YES","shares":5,"gross":195000,"fees":9370,"profit":-1029180,"cash":70993970}
+{"now":1798345625,"action":"BUY","id":"7362309","title":"Will the average Ornn H200 rental price in December 2026 be above $5.50?","strategy":"swing","side":"YES","shares":5,"gross":1030000,"fees":0,"profit":null,"cash":69963970}
