@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-27T05:21:39.000Z
+2026-12-27T06:00:58.000Z
 
 **Simulation active**
 
-International · 49505 eligible · 149 quoted · 15 request or quote skips
+International · 49767 eligible · 145 quoted · 19 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -31,7 +31,6 @@ ROI **-2.5654%** · 17 fills
 
 ## Latest fills
 
-- SELL YES × 5 · Will the average Ornn H200 rental price in December 2026 be above  5.50? · gross $0.86500 · fee $0.00000
 
 ## Strategy trials
 
