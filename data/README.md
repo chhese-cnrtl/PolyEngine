@@ -1,12 +1,12 @@
 # PolyEngine · Paper only
 
-2027-01-01T01:34:39.000Z
+2027-01-01T02:31:12.000Z
 
 **Simulation active**
 
-International · 52240 eligible · 30 quoted · 132 request or quote skips
+International · 52071 eligible · 33 quoted · 128 request or quote skips
 
-US · 0 catalog samples · observation only
+US · 5 catalog samples · observation only
 
 | Account | USD |
 |---|---:|
@@ -31,7 +31,6 @@ ROI **-2.9655%** · 19 fills
 
 ## Latest fills
 
-- SELL NO × 5 · Israel x Iran ceasefire continues through January 2, 2027? · gross $0.90000 · fee $0.00000
 
 ## Strategy trials
 
