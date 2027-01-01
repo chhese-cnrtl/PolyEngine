@@ -1,23 +1,23 @@
 # PolyEngine · Paper only
 
-2027-01-01T08:37:53.000Z
+2027-01-01T09:28:20.000Z
 
 **Simulation active**
 
-International · 51121 eligible · 90 quoted · 71 request or quote skips
+International · 50775 eligible · 83 quoted · 78 request or quote skips
 
 US · 5 catalog samples · observation only
 
 | Account | USD |
 |---|---:|
-| Cash | $70.42897 |
-| Equity | $97.03455 |
+| Cash | $69.47897 |
+| Equity | $96.98455 |
 | Realized | $-1.93929 |
-| Unrealized | $-1.02616 |
-| Net P&L | $-2.96545 |
+| Unrealized | $-1.07616 |
+| Net P&L | $-3.01545 |
 | Fees | $0.37103 |
 
-ROI **-2.9655%** · 19 fills
+ROI **-3.0154%** · 20 fills
 
 ## Open positions
 
@@ -28,9 +28,11 @@ ROI **-2.9655%** · 19 fills
 - Will Real Sociedad de Fútbol win on 2026-12-13? · swing · 5 × YES · $-0.12538 · marked 2026-12-13T18:44:14.000Z **STALE**
 - Will Real Madrid CF win on 2026-12-13? · swing · 5 × YES · $-0.07598 · marked 2026-12-13T20:57:32.000Z **STALE**
 - Will SSC Napoli win on 2026-12-13? · swing · 5 × NO · $-0.16718 · marked 2026-12-13T20:57:32.000Z **STALE**
+- Israel x Iran ceasefire continues through January 2, 2027? · swing · 5 × NO · $-0.05000 · marked 2027-01-01T09:28:20.000Z
 
 ## Latest fills
 
+- BUY NO × 5 · Israel x Iran ceasefire continues through January 2, 2027? · gross $0.95000 · fee $0.00000
 
 ## Strategy trials
 
@@ -39,6 +41,6 @@ ROI **-2.9655%** · 19 fills
 - value50000 · 70 fills · $-8.53176
 - value100000 · 64 fills · $-4.09660
 - swing15000 · 9 fills · $-0.96210
-- swing30000 · 19 fills · $-2.96545
+- swing30000 · 20 fills · $-3.01545
 
 Thresholds in millionths of USD per share: {"arb":1000,"value":null,"swing":30000}
