@@ -1,10 +1,10 @@
 # PolyEngine · Paper only
 
-2026-12-31T23:51:29.000Z
+2027-01-01T00:23:36.000Z
 
 **Simulation active**
 
-International · 52469 eligible · 81 quoted · 80 request or quote skips
+International · 52203 eligible · 63 quoted · 98 request or quote skips
 
 US · 5 catalog samples · observation only
 
@@ -28,7 +28,7 @@ ROI **-2.7155%** · 18 fills
 - Will Real Sociedad de Fútbol win on 2026-12-13? · swing · 5 × YES · $-0.12538 · marked 2026-12-13T18:44:14.000Z **STALE**
 - Will Real Madrid CF win on 2026-12-13? · swing · 5 × YES · $-0.07598 · marked 2026-12-13T20:57:32.000Z **STALE**
 - Will SSC Napoli win on 2026-12-13? · swing · 5 × NO · $-0.16718 · marked 2026-12-13T20:57:32.000Z **STALE**
-- Israel x Iran ceasefire continues through January 2, 2027? · swing · 5 × NO · $-0.15000 · marked 2026-12-31T23:51:29.000Z
+- Israel x Iran ceasefire continues through January 2, 2027? · swing · 5 × NO · $-0.15000 · marked 2027-01-01T00:23:36.000Z
 
 ## Latest fills
 
